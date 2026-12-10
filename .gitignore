@@ -1,0 +1,10 @@
+
+# secrets: .env не комітимо, шаблон комітимо
+.env
+.env.*
+!.env.template
+
+.DS_Store
+node_modules
+dist
+*.local
