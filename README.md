@@ -4,8 +4,8 @@
 
 Веб-застосунок із рецептами «Foodies»: пошук за категорією, інгредієнтом і регіоном, власні та
 улюблені рецепти, підписки на інших користувачів. Це клієнтська частина фінального командного
-проєкту курсів React + Node.js (GoIT). Бекенд знаходиться в окремому репозиторії: <посилання на
-бекенд-репозиторій>.
+проєкту курсів React + Node.js (GoIT). Бекенд знаходиться в окремому репозиторії:
+[Foodies-final-project](https://github.com/TetiCaceres/Foodies-final-project).
 
 ## Технології
 
@@ -13,10 +13,11 @@ React, TypeScript, Vite, Redux Toolkit, React Router, Formik + Yup, Axios, react
 
 ## Запуск локально
 
-Потрібно: Node.js 20.19+, запущений бекенд (див. README бекенд-репозиторію).
+Потрібно: Node.js 20.19+, запущений бекенд (див.
+[README бекенду](https://github.com/TetiCaceres/Foodies-final-project#readme)).
 
 ```bash
-git clone https://github.com/<ваш-акаунт>/lord-of-the-recipes-front.git
+git clone https://github.com/TetiCaceres/lord-of-the-recipes-front.git
 cd lord-of-the-recipes-front
 git checkout dev
 
@@ -45,6 +46,7 @@ npm run dev                # http://localhost:5173
 
 ## Посилання
 
+- Репозиторій бекенду: [Foodies-final-project](https://github.com/TetiCaceres/Foodies-final-project)
 - Frontend (GitHub Pages): _буде після деплою_
 - Backend / Swagger: _буде після деплою_
 
