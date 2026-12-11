@@ -48,8 +48,15 @@ a {
   text-decoration: none;
 }
 
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  letter-spacing: inherit;
+}
+
 button {
-  font-family: inherit;
   cursor: pointer;
   border: none;
   background: transparent;
