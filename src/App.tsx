@@ -2,6 +2,7 @@ import { lazy } from 'react';
 import { Route, Routes } from 'react-router-dom';
 import { Toaster } from 'react-hot-toast';
 import SharedLayout from './components/shared-layout/shared-layout';
+import ModalRoot from './components/modal-root/modal-root';
 import PrivateRoute from './components/private-route/private-route';
 
 const HomePage = lazy(() => import('./pages/home/home-page'));
@@ -36,6 +37,7 @@ export default function App() {
           <Route path="*" element={<NotFoundPage />} />
         </Route>
       </Routes>
+      <ModalRoot />
       <Toaster position="top-right" />
     </>
   );

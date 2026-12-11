@@ -2,6 +2,7 @@ import { combineReducers, configureStore, type UnknownAction } from '@reduxjs/to
 import authReducer from './auth/auth-slice';
 import { saveAuth } from './auth/auth-storage';
 import catalogReducer from './catalog/catalog-slice';
+import modalReducer from './modal/modal-slice';
 import { configureApi } from '../services/api';
 
 const RESET_STORE = 'app/resetStore';
@@ -9,6 +10,7 @@ const RESET_STORE = 'app/resetStore';
 const appReducer = combineReducers({
   auth: authReducer,
   catalog: catalogReducer,
+  modal: modalReducer,
 });
 
 const rootReducer = (state: ReturnType<typeof appReducer> | undefined, action: UnknownAction) =>
